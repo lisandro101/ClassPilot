@@ -1,0 +1,9 @@
+{
+ "title":"Cómo leer un gráfico",
+ "slides":[
+ {"id":"inicio","title":"¿Se duplicaron las ventas?","body":"Enero · 100 unidades\nFebrero · 110 unidades","minutes":2,"notes":"[DECÍ] Imaginemos que el gráfico muestra una barra el doble de alta que la otra.\n[PREGUNTÁ] ¿Se duplicaron las ventas?\n[SI NADIE RESPONDE] Probemos con las cifras. La diferencia es de diez unidades.","extra":"Pedí un ejemplo de un gráfico engañoso en una noticia.","short":"Leé los dos valores y pasá al voto."},
+ {"id":"voto","title":"Una pregunta antes de calcular","body":"¿Cuánto crecieron las ventas respecto de enero?","minutes":3,"question":"De 100 a 110 unidades, ¿cuánto crecieron las ventas?","options":["5 %","10 %","100 %"],"answer":"10 %. El valor inicial es 100 y la diferencia es 10.","notes":"[ACCIÓN] Abrí la votación. Compartí el enlace por el chat.\n[ESPERÁ] Dales treinta segundos. Cerrá y mostrá los resultados.\n[TRANSICIÓN] Veamos qué número elegimos como base."},
+ {"id":"base","title":"El denominador cambia la historia","body":"(110 − 100) ÷ 100 = 10 %\nLa base es el valor inicial.","minutes":4,"notes":"[MOSTRÁ] Señalá el 100 que divide la diferencia.\n[DECÍ] Si la escala empieza en 90, la altura visible pasa de 10 a 20. Las ventas subieron solo un 10 %.","copy":"¿Qué ocurre si el mes siguiente bajamos de 110 a 100?","extra":"Calculá la vuelta a 100. La caída es de 9,09 % porque cambia la base."},
+ {"id":"cierre","title":"Preguntas y respuestas","body":"¿Qué revisarías antes de compartir un gráfico?","minutes":2,"notes":"[SI NADIE RESPONDE] Revisá el punto de partida del eje y la base del porcentaje.\n[CIERRE] Gracias por participar."}
+ ]
+}
