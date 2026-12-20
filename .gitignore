@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data/
+*.db*
+*.sqlite*
+*.csv
+*.json
+!examples/demo.json
+*.pptx
+*.pdf
+*.zip
+*.log
+.DS_Store
